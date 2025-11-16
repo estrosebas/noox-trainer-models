@@ -1,0 +1,1 @@
+este modelo buca cargar 2 datasets uno q si son los correctos y unso genrales, luego se les hace augmentation a los datasets, luego se le entenara al modelo usando red neuoronalk conbolusional de estos archvios presentes

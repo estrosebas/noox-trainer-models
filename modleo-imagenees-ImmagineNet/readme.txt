@@ -1,0 +1,1 @@
+Este modelo trata de etrenear un clasificador de iamgenes basaddo en usar primero ImagineNet, primero se cargan los 2  datasets y se les ahce data augmentation a cada datsets luego se cargany se entrena el modelo usando ImginNEt y se exporta en .h5

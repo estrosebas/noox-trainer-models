@@ -1,0 +1,5 @@
+.venv
+/sangre/class1
+/sangre/class2
+__pycache__/
+*.pyc

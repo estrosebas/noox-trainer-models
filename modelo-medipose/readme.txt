@@ -1,0 +1,1 @@
+este flujo hace lo siguiente, primero extrae keypoints de 2 datasets uno q cumple una condidicio y otro q no, luego se les hace data augmentation a cada datset para lueg extraer con mediapipe pose en un archivo csv, leugo se entrena el modelo con ese csv, finalmente se exporta el modelo en h5 y su scaler
